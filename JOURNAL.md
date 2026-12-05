@@ -11,4 +11,4 @@ CubeSat Example:
 <img width="250" height="196" alt="Ncube2" src="https://github.com/user-attachments/assets/390e727f-ddaa-48a8-a7a1-9f61412fac8c" />
 
 
-**Total time spent: 1h**
+**Total time spent: 30min**
